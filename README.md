@@ -83,3 +83,12 @@
   <img height="170em" src="https://github-readme-stats.vercel.app/api?username=SASagorAhmed&show_icons=true&theme=tokyonight&hide_border=true" alt="Sagor Ahmed's GitHub Stats" />
   <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SASagorAhmed&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
+
+---
+
+### 🎓 Teaching & Academic Interests
+
+Passionate about mentoring students and teaching core CSE subjects:
+- **Programming & Labs:** Structured Programming, Object-Oriented Programming (OOP)
+- **Core CS & Systems:** Data Structures & Algorithms, Theory of Computation, Database Management Systems (DBMS), Software Engineering
+- **AI & Modern Development:** Artificial Intelligence, Machine Learning, Data Science, Web & Mobile Application Development
