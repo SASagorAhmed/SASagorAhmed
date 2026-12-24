@@ -2,7 +2,8 @@
 
 # Hi, I'm Sagor Ahmed 👋
 
-### Full-Stack & AI Engineer • Published Researcher (*Scientific Reports*, Springer Nature) • BSc in CSE (Major: Data Science) @ UIU
+### Full-Stack & AI Engineer • Published Researcher (*Scientific Reports*, Springer Nature)
+#### BSc in CSE (Major: Data Science) • Final Year Design Project in Software Development @ UIU
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sagor%20Ahmed-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sagor-ahmed-57b57227a/)
 [![Scientific Reports](https://img.shields.io/badge/Nature%20Scientific%20Reports-2026%20Paper-0F172A?style=for-the-badge&logo=springer&logoColor=38BDF8)](https://doi.org/10.1038/s41598-026-58710-9)
